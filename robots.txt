@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://doctordoomm.github.io/printer-drivers/sitemap.xml
